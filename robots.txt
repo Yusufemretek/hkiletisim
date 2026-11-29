@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yusufemretek.github.io/hkiletisim/sitemap.xml

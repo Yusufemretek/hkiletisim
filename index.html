@@ -6,7 +6,7 @@
   <title>HK İletişim Niğde | Cep Telefonu, Aksesuar ve Teknik Servis</title>
   <meta name="description" content="Niğde Merkez'de HK İletişim: sıfır ve garantili ikinci el cep telefonu, aksesuar, aynı gün ekran değişimi ve teknik servis, hat işlemleri. Köroğlu İş Merkezi.">
   <link rel="canonical" href="https://yusufemretek.github.io/hkiletisim/">
-  <meta name="theme-color" content="#111111">
+  <meta name="theme-color" content="#07090d">
 
   <!-- Paylaşım önizlemesi (WhatsApp, Facebook, X) -->
   <meta property="og:type" content="website">
@@ -60,7 +60,7 @@
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="icon" type="image/svg+xml" href="logo/hk-logo-ikon.svg">
   <link rel="icon" type="image/png" href="logo/hk-logo-ikon.png">
   <link rel="stylesheet" href="css/style.css">
@@ -77,11 +77,12 @@
       <nav class="nav__links" id="ana-menu" aria-label="Ana menü">
         <a href="#hizmetler">Hizmetler</a>
         <a href="#urunler">Ürünler</a>
+        <a href="#servis">Servis</a>
         <a href="#hakkimizda">Hakkımızda</a>
         <a href="#iletisim">İletişim</a>
       </nav>
       <div class="nav__right">
-        <a href="tel:+905373969798" class="btn btn--dark btn--sm">Hemen Ara</a>
+        <a href="tel:+905373969798" class="btn btn--accent btn--sm">Hemen Ara</a>
         <button class="nav__toggle" type="button" aria-label="Menüyü aç" aria-expanded="false" aria-controls="ana-menu">
           <span></span><span></span>
         </button>
@@ -89,16 +90,24 @@
     </div>
   </header>
 
+  <main>
   <!-- GİRİŞ -->
   <section class="hero">
+    <div class="hero__grid" aria-hidden="true"></div>
     <div class="container hero__inner">
       <div class="hero__text">
-        <p class="eyebrow">Cep telefonu · Aksesuar · Teknik servis</p>
-        <h1>Telefonunuz için<br>güvenilir adres.</h1>
+        <p class="status" data-status>
+          <span class="status__dot"></span>
+          <span data-status-text>Merkez / Niğde</span>
+        </p>
+        <h1>Telefonunuz için<br><span class="grad">güvenilir adres.</span></h1>
         <p class="lead">Sıfır ve garantili ikinci el telefonlar, orijinal aksesuarlar ve aynı gün teknik servis. Mağazamıza gelin, ihtiyacınıza en uygun cihazı birlikte seçelim.</p>
         <div class="hero__actions">
           <a href="#iletisim" class="btn btn--accent">Mağazaya Gel</a>
-          <a href="https://wa.me/905373969798" class="btn btn--ghost">WhatsApp'tan Yaz</a>
+          <a href="https://wa.me/905373969798" class="btn btn--ghost">
+            <svg class="btn__icon" viewBox="0 0 24 24"><path d="M3.5 20.5l1.2-4.1A8.6 8.6 0 1 1 8 19.4z"/></svg>
+            WhatsApp'tan Yaz
+          </a>
         </div>
         <ul class="hero__facts">
           <li><strong>10+</strong><span>yıllık tecrübe</span></li>
@@ -108,11 +117,13 @@
       </div>
 
       <div class="hero__phones" aria-hidden="true">
+        <div class="hero__glow"></div>
+        <div class="hero__ring"></div>
         <div class="phone phone--blue phone--back-left">
           <div class="phone__screen screen--ocean">
             <div class="island"></div>
             <div class="lock">
-              <span class="lock__date">Perşembe 26 Kasım</span>
+              <span class="lock__date">Pazar 29 Kasım</span>
               <span class="lock__time">09:41</span>
             </div>
           </div>
@@ -121,7 +132,7 @@
           <div class="phone__screen screen--sunset">
             <div class="island"></div>
             <div class="lock">
-              <span class="lock__date">Perşembe 26 Kasım</span>
+              <span class="lock__date">Pazar 29 Kasım</span>
               <span class="lock__time">09:41</span>
             </div>
             <div class="widgets">
@@ -134,11 +145,25 @@
           <div class="phone__screen screen--night">
             <div class="island"></div>
             <div class="lock">
-              <span class="lock__date">Perşembe 26 Kasım</span>
+              <span class="lock__date">Pazar 29 Kasım</span>
               <span class="lock__time">09:41</span>
             </div>
           </div>
         </div>
+        <div class="chip chip--a"><span class="chip__dot"></span>Garantili servis</div>
+        <div class="chip chip--b"><span class="chip__dot chip__dot--green"></span>Takas imkânı</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MARKALAR -->
+  <section class="brands" aria-label="Çalıştığımız markalar">
+    <div class="brands__track">
+      <div class="brands__row">
+        <span>Apple</span><span>Samsung</span><span>Xiaomi</span><span>Huawei</span><span>Oppo</span><span>Honor</span><span>Realme</span><span>Redmi</span>
+      </div>
+      <div class="brands__row" aria-hidden="true">
+        <span>Apple</span><span>Samsung</span><span>Xiaomi</span><span>Huawei</span><span>Oppo</span><span>Honor</span><span>Realme</span><span>Redmi</span>
       </div>
     </div>
   </section>
@@ -146,47 +171,47 @@
   <!-- HİZMETLER -->
   <section id="hizmetler" class="section">
     <div class="container">
-      <div class="section__head">
+      <div class="section__head reveal">
         <p class="eyebrow">Hizmetlerimiz</p>
         <h2>Telefonla ilgili her şey, tek mağazada.</h2>
       </div>
       <div class="services">
-        <article class="service">
+        <article class="service reveal">
           <div class="service__icon">
             <svg viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10 18h4"/></svg>
           </div>
           <h3>Sıfır Telefon Satışı</h3>
           <p>iPhone başta olmak üzere tüm popüler markaların son modelleri, faturalı ve kutulu.</p>
         </article>
-        <article class="service">
+        <article class="service reveal">
           <div class="service__icon">
             <svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 14-5.3M20 12a8 8 0 0 1-14 5.3"/><path d="M18 3v4h-4M6 21v-4h4"/></svg>
           </div>
           <h3>İkinci El Alım-Satım</h3>
           <p>Test edilmiş, garantili ikinci el cihazlar. Eski telefonunuzu değerinde alıyor, takas yapıyoruz.</p>
         </article>
-        <article class="service">
+        <article class="service reveal">
           <div class="service__icon">
             <svg viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg>
           </div>
           <h3>Teknik Servis</h3>
           <p>Ekran, batarya, kamera ve şarj soketi değişimi. Çoğu işlem aynı gün, garantili.</p>
         </article>
-        <article class="service">
+        <article class="service reveal">
           <div class="service__icon">
             <svg viewBox="0 0 24 24"><path d="M9 2v6M15 2v6M7 8h10v4a5 5 0 0 1-10 0z"/><path d="M12 17v5"/></svg>
           </div>
           <h3>Aksesuar</h3>
           <p>Kılıf, ekran koruyucu, şarj aleti, kablo ve kulaklık. Orijinal ve kaliteli ürünler.</p>
         </article>
-        <article class="service">
+        <article class="service reveal">
           <div class="service__icon">
             <svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 3v4h6V3M9 12h6M9 16h4"/></svg>
           </div>
           <h3>Hat ve Fatura İşlemleri</h3>
           <p>Yeni hat, numara taşıma ve tarife değişikliği işlemleriniz hızlıca yapılır.</p>
         </article>
-        <article class="service">
+        <article class="service reveal">
           <div class="service__icon">
             <svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg>
           </div>
@@ -198,16 +223,17 @@
   </section>
 
   <!-- ÜRÜNLER / TELEFON VİTRİNİ -->
-  <section id="urunler" class="section section--dark">
+  <section id="urunler" class="section section--panel">
     <div class="container">
-      <div class="section__head">
-        <p class="eyebrow eyebrow--light">Vitrin</p>
+      <div class="section__head reveal">
+        <p class="eyebrow">Vitrin</p>
         <h2>Mağazamızda öne çıkanlar.</h2>
         <p class="section__sub">Stok ve güncel fiyat bilgisi için mağazamızı arayın veya WhatsApp'tan yazın.</p>
       </div>
       <div class="showcase">
-        <div class="showcase__item">
-          <div class="showcase__stage">
+        <div class="showcase__item reveal">
+          <div class="showcase__stage stage--sunset">
+            <span class="tag">Sıfır</span>
             <div class="phone phone--titanium phone--sm">
               <div class="phone__screen screen--sunset"><div class="island"></div></div>
             </div>
@@ -215,8 +241,9 @@
           <h3>iPhone Pro Serisi</h3>
           <p>Sıfır, kutulu, faturalı</p>
         </div>
-        <div class="showcase__item">
-          <div class="showcase__stage">
+        <div class="showcase__item reveal">
+          <div class="showcase__stage stage--ocean">
+            <span class="tag">Sıfır</span>
             <div class="phone phone--blue phone--sm">
               <div class="phone__screen screen--ocean"><div class="island"></div></div>
             </div>
@@ -224,8 +251,9 @@
           <h3>iPhone Standart Seri</h3>
           <p>Farklı renk ve hafıza seçenekleri</p>
         </div>
-        <div class="showcase__item">
-          <div class="showcase__stage">
+        <div class="showcase__item reveal">
+          <div class="showcase__stage stage--night">
+            <span class="tag tag--green">Garantili</span>
             <div class="phone phone--black phone--sm">
               <div class="phone__screen screen--night"><div class="island"></div></div>
             </div>
@@ -237,13 +265,42 @@
     </div>
   </section>
 
-  <!-- HAKKIMIZDA -->
-  <section id="hakkimizda" class="section">
-    <div class="container about">
-      <div class="about__brand">
-        <img src="logo/hk-logo-kare.png" alt="HK İletişim logosu" width="1080" height="1080" loading="lazy">
+  <!-- SERVİS SÜRECİ -->
+  <section id="servis" class="section">
+    <div class="container">
+      <div class="section__head reveal">
+        <p class="eyebrow">Teknik servis</p>
+        <h2>Üç adımda tamir, sürpriz yok.</h2>
       </div>
-      <div class="about__text">
+      <ol class="steps">
+        <li class="step reveal">
+          <span class="step__num">01</span>
+          <h3>Cihazınızı getirin</h3>
+          <p>Mağazamıza uğrayın ya da arızayı WhatsApp'tan yazın, fotoğrafını gönderin.</p>
+        </li>
+        <li class="step reveal">
+          <span class="step__num">02</span>
+          <h3>Fiyatı önceden öğrenin</h3>
+          <p>Arızayı tespit eder, işlem ücretini baştan söyleriz. Onayınız olmadan işlem yapılmaz.</p>
+        </li>
+        <li class="step reveal">
+          <span class="step__num">03</span>
+          <h3>Aynı gün teslim alın</h3>
+          <p>Ekran, batarya ve şarj soketi gibi çoğu işlem aynı gün, garantili teslim edilir.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- HAKKIMIZDA -->
+  <section id="hakkimizda" class="section section--panel">
+    <div class="container about">
+      <div class="about__brand reveal">
+        <div class="about__glow" aria-hidden="true"></div>
+        <img src="logo/hk-logo-ikon.svg" alt="HK İletişim logosu" width="220" height="220" loading="lazy">
+        <p class="about__tagline">HK İletişim<span>Merkez / Niğde</span></p>
+      </div>
+      <div class="about__text reveal">
         <p class="eyebrow">Hakkımızda</p>
         <h2>Yılların tecrübesi, samimi hizmet.</h2>
         <p>HK İletişim olarak müşterilerimize doğru cihazı, doğru fiyatla sunmayı ilke edindik. Sattığımız her telefonun arkasında duruyor, servis sonrası desteği de aynı özenle veriyoruz.</p>
@@ -259,46 +316,78 @@
     </div>
   </section>
 
-  <!-- İLETİŞİM -->
-  <section id="iletisim" class="section section--soft">
+  <!-- ÇAĞRI BANDI -->
+  <section class="section section--tight">
     <div class="container">
-      <div class="section__head">
-        <p class="eyebrow">İletişim</p>
-        <h2>Bize ulaşın.</h2>
-      </div>
-      <div class="contact">
-        <div class="contact__cards">
-          <a class="contact__card" href="tel:+905373969798">
-            <span class="contact__icon"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
-            <span class="contact__label">Telefon</span>
-            <span class="contact__value">0 (537) 396 97 98</span>
-          </a>
-          <a class="contact__card" href="https://wa.me/905373969798">
-            <span class="contact__icon contact__icon--wa"><svg viewBox="0 0 24 24"><path d="M3.5 20.5l1.2-4.1A8.6 8.6 0 1 1 8 19.4z"/><g transform="translate(7.6 7.4) scale(.38)"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" stroke-width="4.2"/></g></svg></span>
-            <span class="contact__label">WhatsApp</span>
-            <span class="contact__value">0 (537) 396 97 98</span>
-          </a>
-          <div class="contact__card">
-            <span class="contact__icon"><svg viewBox="0 0 24 24"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
-            <span class="contact__label">Adres</span>
-            <span class="contact__value">Köroğlu İş Merkezi No:2 İç Kapı No:1<br>Merkez / Niğde</span>
-          </div>
-          <div class="contact__card">
-            <span class="contact__icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
-            <span class="contact__label">Çalışma Saatleri</span>
-            <span class="contact__value">Pazartesi – Cumartesi: <span class="nowrap">09:00 – 20:00</span><br>Pazar: <span class="nowrap">11:00 – 18:00</span></span>
-          </div>
+      <div class="cta reveal">
+        <div class="cta__text">
+          <h2>Telefonunuz mu bozuldu, yenisini mi arıyorsunuz?</h2>
+          <p>Arayın ya da yazın, stok ve fiyat bilgisini hemen verelim.</p>
+        </div>
+        <div class="cta__actions">
+          <a href="tel:+905373969798" class="btn btn--light">0 (537) 396 97 98</a>
+          <a href="https://wa.me/905373969798" class="btn btn--outline-light">WhatsApp</a>
         </div>
       </div>
     </div>
   </section>
 
+  <!-- İLETİŞİM -->
+  <section id="iletisim" class="section">
+    <div class="container">
+      <div class="section__head reveal">
+        <p class="eyebrow">İletişim</p>
+        <h2>Bize ulaşın.</h2>
+      </div>
+      <div class="contact__cards">
+        <a class="contact__card reveal" href="tel:+905373969798">
+          <span class="contact__icon"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+          <span class="contact__label">Telefon</span>
+          <span class="contact__value">0 (537) 396 97 98</span>
+        </a>
+        <a class="contact__card reveal" href="https://wa.me/905373969798">
+          <span class="contact__icon contact__icon--wa"><svg viewBox="0 0 24 24"><path d="M3.5 20.5l1.2-4.1A8.6 8.6 0 1 1 8 19.4z"/><g transform="translate(7.6 7.4) scale(.38)"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" stroke-width="4.2"/></g></svg></span>
+          <span class="contact__label">WhatsApp</span>
+          <span class="contact__value">0 (537) 396 97 98</span>
+        </a>
+        <a class="contact__card reveal" href="https://www.google.com/maps/search/?api=1&amp;query=K%C3%B6ro%C4%9Flu+%C4%B0%C5%9F+Merkezi+Ni%C4%9Fde" target="_blank" rel="noopener">
+          <span class="contact__icon"><svg viewBox="0 0 24 24"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
+          <span class="contact__label">Adres</span>
+          <span class="contact__value">Köroğlu İş Merkezi No:2 İç Kapı No:1<br>Merkez / Niğde</span>
+          <span class="contact__more">Yol tarifi al →</span>
+        </a>
+        <div class="contact__card reveal">
+          <span class="contact__icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+          <span class="contact__label">Çalışma Saatleri</span>
+          <span class="contact__value">Pazartesi – Cumartesi: <span class="nowrap">09:00 – 20:00</span><br>Pazar: <span class="nowrap">11:00 – 18:00</span></span>
+        </div>
+      </div>
+    </div>
+  </section>
+  </main>
+
   <footer class="footer">
     <div class="container footer__inner">
-      <a href="#" class="logo logo--light">
-        <img class="logo__mark" src="logo/hk-logo-ikon.svg" alt="" width="40" height="40">
-        <span class="logo__text">İletişim</span>
-      </a>
+      <div class="footer__brand">
+        <a href="#" class="logo">
+          <img class="logo__mark" src="logo/hk-logo-ikon.svg" alt="" width="40" height="40">
+          <span class="logo__text">İletişim</span>
+        </a>
+        <p>Cep telefonu, aksesuar ve teknik servis.<br>Köroğlu İş Merkezi, Merkez / Niğde.</p>
+      </div>
+      <nav class="footer__links" aria-label="Alt menü">
+        <a href="#hizmetler">Hizmetler</a>
+        <a href="#urunler">Ürünler</a>
+        <a href="#servis">Servis</a>
+        <a href="#hakkimizda">Hakkımızda</a>
+        <a href="#iletisim">İletişim</a>
+      </nav>
+      <div class="footer__contact">
+        <a href="tel:+905373969798">0 (537) 396 97 98</a>
+        <a href="https://wa.me/905373969798">WhatsApp</a>
+      </div>
+    </div>
+    <div class="container footer__bottom">
       <p>© 2026 HK İletişim. Tüm hakları saklıdır.</p>
     </div>
   </footer>
@@ -315,6 +404,9 @@
 
   <script>
     (function () {
+      document.documentElement.classList.add('js');
+
+      // Menü
       var nav = document.querySelector('.nav');
       var btn = document.querySelector('.nav__toggle');
       function setOpen(open) {
@@ -326,6 +418,39 @@
       document.querySelectorAll('.nav__links a').forEach(function (a) {
         a.addEventListener('click', function () { setOpen(false); });
       });
+      function onScroll() { nav.classList.toggle('is-scrolled', window.scrollY > 8); }
+      window.addEventListener('scroll', onScroll, { passive: true });
+      onScroll();
+
+      // Şu an açık mı? (Türkiye saatine göre)
+      try {
+        var parts = new Intl.DateTimeFormat('en-GB', {
+          timeZone: 'Europe/Istanbul', weekday: 'short', hour: '2-digit', minute: '2-digit', hour12: false
+        }).formatToParts(new Date());
+        var get = function (t) { return (parts.find(function (p) { return p.type === t; }) || {}).value; };
+        var day = get('weekday');
+        var mins = parseInt(get('hour'), 10) * 60 + parseInt(get('minute'), 10);
+        var sunday = day === 'Sun';
+        var open = sunday ? (mins >= 660 && mins < 1080) : (mins >= 540 && mins < 1200);
+        var closeAt = sunday ? '18:00' : '20:00';
+        var el = document.querySelector('[data-status]');
+        var txt = document.querySelector('[data-status-text]');
+        el.classList.add(open ? 'is-open' : 'is-closed');
+        txt.textContent = open ? 'Şu an açık · Kapanış ' + closeAt : 'Şu an kapalı · Merkez / Niğde';
+      } catch (e) {}
+
+      // Kaydırınca beliren öğeler
+      var items = document.querySelectorAll('.reveal');
+      if (!('IntersectionObserver' in window)) {
+        items.forEach(function (i) { i.classList.add('is-in'); });
+        return;
+      }
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); }
+        });
+      }, { rootMargin: '0px 0px -8% 0px' });
+      items.forEach(function (i) { io.observe(i); });
     })();
   </script>
 </body>
